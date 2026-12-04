@@ -58,17 +58,8 @@ The proposed RailQR architecture consists of:
 Passenger → Mobile Application → QR Code Scanning → Location Identification → Station Database → Smart Route Calculation → Crowd and Accessibility Analysis → Navigation Instructions.
 
 ## Use Cases
+<img width="1327" height="922" alt="image" src="https://github.com/user-attachments/assets/91f49542-ad47-4ad3-a8e3-e92a6ddb1a41" />
 
-1. Passengers can scan QR codes to identify their current station location.
-2. Users can search for platforms, ticket counters, restrooms and food courts.
-3. Passengers can receive step-by-step navigation instructions.
-4. Users can receive alternative routes when paths are crowded or temporarily closed.
-5. Wheelchair users can find routes using verified lifts and ramps.
-6. Visually impaired passengers can access voice-guided navigation.
-7. Passengers can access downloaded station maps offline.
-8. Users can locate emergency exits and medical assistance centres.
-9. Railway administrators can update station checkpoint information.
-10. Administrators can monitor reported congestion and publish route updates.
 
 ## Technology Stack
 
